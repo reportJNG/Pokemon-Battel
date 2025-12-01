@@ -1,6 +1,6 @@
 'use client';
 import styles from './Center.module.css';
-import { pokeloader,PokemonInfo } from '../api/email/route';
+import { pokeloader,PokemonInfo } from '../lib/pokeloader';
 import { useState,useRef } from 'react';
 import Image from 'next/image';
 export default function Center(){
