@@ -1,0 +1,68 @@
+/* -------------------------- */
+/* ⬆️ PRO NOTIFICATION UI     */
+/* -------------------------- */
+
+.container {
+  position: fixed;
+  top: 72px;
+  right: 22px;
+
+  background: rgba(20, 20, 20, 0.92);
+  backdrop-filter: blur(8px);
+
+  padding: 14px 18px 10px 18px;
+  border-radius: 14px;
+
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+
+  min-width: 240px;
+  max-width: 320px;
+
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+
+  animation: slideIn 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 99999;
+}
+
+/* Smooth message text */
+.text {
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Timer bar (shrinks automatically) */
+.timerBar {
+  height: 3px;
+  width: 100%;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #4df5a8, #1de37a);
+  animation: timerShrink 3.5s linear forwards;
+}
+
+/* PRO Slide animation */
+@keyframes slideIn {
+  0% {
+    opacity: 0;
+    transform: translate(40px, -10px) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+  }
+}
+
+/* Timer shrink effect */
+@keyframes timerShrink {
+  from {
+    width: 100%;
+  }
+  to {
+    width: 0%;
+  }
+}
